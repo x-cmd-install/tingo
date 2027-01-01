@@ -14,13 +14,13 @@ x install tingo
 
 ## Code insight
 
-Total: **38,904** lines of code across **169** files in the top 5 languages.
+Total: **39,872** lines of code across **172** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,233 | 396 | 1,210 | 45 |
-| Python | 8,291 | 146 | 1,679 | 42 |
-| TypeScript | 6,544 | 249 | 363 | 34 |
+| Rust | 17,135 | 437 | 1,281 | 48 |
+| Python | 8,307 | 146 | 1,685 | 42 |
+| TypeScript | 6,573 | 253 | 364 | 34 |
 | Html | 2,827 | 3 | 24 | 36 |
 | Css | 1,859 | 80 | 112 | 12 |
 
@@ -33,27 +33,27 @@ Total: **38,904** lines of code across **169** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.1` (2026-12-25)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 74 · **Forks**: 13 · **Open issues**: 7 · **Contributors**: 2
+- **Stars**: 75 · **Forks**: 14 · **Open issues**: 7 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 43 · **Open PRs**: 4 · **Closed issues**: 3 · **Open issues**: 4 · **Commits**: 203
+- **Releases**: 22 · **Merged PRs**: 53 · **Open PRs**: 4 · **Closed issues**: 3 · **Open issues**: 4 · **Commits**: 239
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 7 | 41 | 4 | 2 | 3 | 80 |
-| last60d | 2026-11-01 | 22 | 43 | 4 | 3 | 4 | 120 |
-| 90d | 2026-10-02 | 22 | 43 | 4 | 3 | 4 | 156 |
-| last180d | 2026-07-04 | 22 | 43 | 4 | 3 | 4 | 156 |
-| 360d | 2026-01-05 | 22 | 43 | 4 | 3 | 4 | 156 |
-| last720d | 2025-01-10 | 22 | 43 | 4 | 3 | 4 | 203 |
+| 30d | 2026-12-02 | 7 | 48 | 4 | 2 | 3 | 105 |
+| last60d | 2026-11-02 | 22 | 53 | 4 | 3 | 4 | 145 |
+| 90d | 2026-10-03 | 22 | 53 | 4 | 3 | 4 | 181 |
+| last180d | 2026-07-05 | 22 | 53 | 4 | 3 | 4 | 181 |
+| 360d | 2026-01-06 | 22 | 53 | 4 | 3 | 4 | 181 |
+| last720d | 2025-01-11 | 22 | 53 | 4 | 3 | 4 | 239 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for tingo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T02:51:00Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:01Z._
