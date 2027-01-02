@@ -2,130 +2,130 @@ about:
   description: "Tingo 听过 · 开源 AI 会议纪要（Mac / Windows）。本地录音转文字，区分说话人，录音不上传。用 Ollama 离线生成会议纪要和待办，点会议记录里的时间戳回听原话。附 Mac 会议录音转文字指南、语音转文字实测、说话人识别教程、免费会议纪要软件选型和飞书妙记开源替代指南。Open-source AI meeting notes for Windows & macOS. Local transcription, speaker diarization, timestamps. 欢迎体验 iOS 版 → https://apps.apple.com/app/id6831226378"
   license: MIT
   homepage: https://tancheng33.github.io/tingo/en.html
-  head: 546ba95
+  head: 9ac4831
   archived: false
-  latestVersion: "v0.8.1"
-  latestRelease: "v0.8.1"
+  latestVersion: "v0.9.0"
+  latestRelease: "v0.9.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:53:53Z
+  collectedAt: 2027-01-02T07:33:58Z
 timeline:
   created: 2026-11-03
-  lastCommit: 2026-12-31
-  lastVersion: 2026-12-25
-  lastRelease: 2026-12-25
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
   lastPrerelease: 
 popularity:
   star: 75
   watcher: 0
   fork: 14
-  release: 22
-  contributor: 2
-  pullRequest: 59
-  issue: 7
+  release: 23
+  contributor: 3
+  pullRequest: 60
+  issue: 8
 language:
-  Rust: 852960
-  Python: 415989
-  TypeScript: 355632
-  CSS: 122234
+  Rust: 905466
+  Python: 444586
+  TypeScript: 372712
+  CSS: 124244
   Swift: 21923
   HTML: 17830
   Shell: 2588
-totalBytes: 1789156
+totalBytes: 1889349
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 7
-    mergedPR: 48
-    openPR: 4
+    mergedPR: 50
+    openPR: 1
     closedIssue: 2
-    openIssue: 3
-    commit: 105
+    openIssue: 4
+    commit: 114
   last60d:
-    since: 2026-11-02
-    release: 22
-    mergedPR: 53
-    openPR: 4
+    since: 2026-11-03
+    release: 23
+    mergedPR: 56
+    openPR: 1
     closedIssue: 3
-    openIssue: 4
-    commit: 145
+    openIssue: 5
+    commit: 154
   last90d:
-    since: 2026-10-03
-    release: 22
-    mergedPR: 53
-    openPR: 4
+    since: 2026-10-04
+    release: 23
+    mergedPR: 56
+    openPR: 1
     closedIssue: 3
-    openIssue: 4
-    commit: 181
+    openIssue: 5
+    commit: 190
   last180d:
-    since: 2026-07-05
-    release: 22
-    mergedPR: 53
-    openPR: 4
+    since: 2026-07-06
+    release: 23
+    mergedPR: 56
+    openPR: 1
     closedIssue: 3
-    openIssue: 4
-    commit: 181
+    openIssue: 5
+    commit: 190
   last360d:
-    since: 2026-01-06
-    release: 22
-    mergedPR: 53
-    openPR: 4
+    since: 2026-01-07
+    release: 23
+    mergedPR: 56
+    openPR: 1
     closedIssue: 3
-    openIssue: 4
-    commit: 181
+    openIssue: 5
+    commit: 190
   last720d:
-    since: 2025-01-11
-    release: 22
-    mergedPR: 53
-    openPR: 4
+    since: 2025-01-12
+    release: 23
+    mergedPR: 56
+    openPR: 1
     closedIssue: 3
-    openIssue: 4
-    commit: 239
+    openIssue: 5
+    commit: 253
 total:
-  release: 22
-  mergedPR: 53
-  openPR: 4
+  release: 23
+  mergedPR: 56
+  openPR: 1
   closedIssue: 3
-  openIssue: 4
-  commit: 239
+  openIssue: 5
+  commit: 253
 ---
 path: /home/runner/.x-repo/github.com/tancheng33/tingo
-collectedAt: 2027-01-01T07:53:55Z
+collectedAt: 2027-01-02T07:34:00Z
 loc:
   Rust:
-    code: 17135
-    comments: 437
-    blanks: 1281
-    files: 48
+    code: 18045
+    comments: 450
+    blanks: 1348
+    files: 49
   Python:
-    code: 8307
-    comments: 146
-    blanks: 1685
-    files: 42
+    code: 8859
+    comments: 153
+    blanks: 1777
+    files: 43
   TypeScript:
-    code: 6573
-    comments: 253
-    blanks: 364
-    files: 34
+    code: 6911
+    comments: 259
+    blanks: 378
+    files: 35
   Html:
-    code: 2827
+    code: 3319
     comments: 3
-    blanks: 24
+    blanks: 28
     files: 36
   Css:
-    code: 1859
-    comments: 80
-    blanks: 112
-    files: 12
+    code: 2364
+    comments: 85
+    blanks: 116
+    files: 13
+  JavaScript:
+    code: 1028
+    comments: 12
+    blanks: 14
+    files: 8
   Json:
     code: 901
     comments: 0
     blanks: 0
     files: 16
-  JavaScript:
-    code: 876
-    comments: 11
-    blanks: 12
-    files: 7
   Yaml:
     code: 472
     comments: 0
@@ -137,7 +137,7 @@ loc:
     blanks: 39
     files: 1
   Xml:
-    code: 203
+    code: 207
     comments: 0
     blanks: 0
     files: 1
@@ -172,11 +172,11 @@ loc:
     blanks: 0
     files: 3
 total:
-  code: 40940
-  comments: 2582
-  blanks: 4063
-  files: 222
+  code: 43943
+  comments: 2640
+  blanks: 4247
+  files: 227
 ---
 
 ---
-{"id":497397543,"author":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOVg3eSc4dpa8n","tag_name":"v0.8.1","target_commitish":"587c78eeee14178e5210ea200598187ba96478e4","name":"Tingo v0.8.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T13:47:59Z","updated_at":"2026-12-25T14:31:46Z","published_at":"2026-12-25T14:31:46Z","assets":[{"id":941011168,"node_id":"RA_kwDOVg3eSc44FrDg","name":"checksums.txt","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":526,"digest":"sha256:34a76995027ed8c78a650bdac48d3cf60090ffff5d35abba32edc095ad65bf93","download_count":41,"created_at":"2026-12-25T14:21:50Z","updated_at":"2026-12-25T14:21:50Z"},{"id":941011157,"node_id":"RA_kwDOVg3eSc44FrDV","name":"latest.json","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":3490,"digest":"sha256:005e82d209d2cb542eb0e33d7a9a31039f246839f5d910b43f0433427ac143df","download_count":409,"created_at":"2026-12-25T14:21:50Z","updated_at":"2026-12-25T14:21:50Z"},{"id":941011046,"node_id":"RA_kwDOVg3eSc44FrBm","name":"Tingo.app.tar.gz","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14109879,"digest":"sha256:7ccea02e8bd8effc637a8d6f6bf79364ffcb3323a9f448f0f061523528d0f0ec","download_count":27,"created_at":"2026-12-25T14:21:48Z","updated_at":"2026-12-25T14:21:56Z"},{"id":941011045,"node_id":"RA_kwDOVg3eSc44FrBl","name":"Tingo.app.tar.gz.sig","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":420,"digest":"sha256:ba5da8bc1d996b360b2ba153761dd4d2482c76c4f6a70e90089eba30969ad9ac","download_count":2,"created_at":"2026-12-25T14:21:48Z","updated_at":"2026-12-25T14:21:48Z"},{"id":941011063,"node_id":"RA_kwDOVg3eSc44FrB3","name":"Tingo_0.8.1_aarch64.dmg","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":14587090,"digest":"sha256:e40f97546cebc064886628c542b66f77f195c5d78e3c729e9733e675b57981ee","download_count":82,"created_at":"2026-12-25T14:21:48Z","updated_at":"2026-12-25T14:21:58Z"},{"id":941011065,"node_id":"RA_kwDOVg3eSc44FrB5","name":"Tingo_0.8.1_x64-setup.exe","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":12853388,"digest":"sha256:32885c97b8750049fae6a6564d038f53ccf35473f519bd013318929c37513e17","download_count":108,"created_at":"2026-12-25T14:21:48Z","updated_at":"2026-12-25T14:21:57Z"},{"id":941011064,"node_id":"RA_kwDOVg3eSc44FrB4","name":"Tingo_0.8.1_x64-setup.exe.sig","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":432,"digest":"sha256:8ff69998c55932309236d139bbb511d559f2c5b5c2bd49a957cf0844719431e4","download_count":4,"created_at":"2026-12-25T14:21:48Z","updated_at":"2026-12-25T14:21:49Z"}],"body":"### 中文\n\n- **一个人说话不再容易被拆成多位说话人**。短句（不足 1.5 秒，比如「好的」「你好」）不会再单独多编出一位说话人；同一个人停顿后继续说，也更容易归到同一位。录音中和转写完成后都会改善。多人会议仍可能分错，可以在「改名与声纹」里修改。\n- **可以自选识别模型的存放位置**。C 盘或系统盘空间不够时，在第一次下载前点「更改」就能换到别的盘；已经下载过的，在「设置 → 存储」里换。模型会先复制并核对，成功后才切换，不用重新下载；旧位置的模型可以确认后删除。\n- 下载模型前会检查磁盘空间，不够时说明还差多少。\n\n自选位置时，模型放在所选文件夹下的 `TingoModels` 里。放在移动硬盘上的话，使用时需要接上硬盘。\n\n在「设置 → 运行环境 → 检查更新」升级，或下载 Apple 芯片 Mac 的 DMG、Windows x64 的 EXE。Windows 安装包尚未做代码签名，SmartScreen 可能会提示。\n\n### English\n\n- **One person is less likely to be split into several speakers.** Short sentences (under 1.5 seconds, such as “OK” or “Hello”) no longer create a new speaker, and someone who pauses and continues is more likely to stay the same speaker. This applies both while recording and after transcription. Meetings with several people can still be mislabelled; correct them in Names & voices.\n- **Choose where speech models are stored.** If your system disk is full, select Change before the first download. If you already have models, change the location in Settings → Storage. Models are copied and verified before switching, so nothing is downloaded again, and you can then delete the old copy.\n- Tingo checks free disk space before downloading a model and tells you how much is needed.\n\nModels go into a `TingoModels` folder inside the folder you choose. If that's on an external drive, keep it connected while using Tingo.\n\nUpgrade in Settings → About → Check for updates, or download the DMG for Apple silicon Macs or the EXE for Windows x64. The Windows installer is not code-signed yet, so SmartScreen may show a warning.\n"}
+{"id":505817605,"author":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOVg3eSc4eJioF","tag_name":"v0.9.0","target_commitish":"546ba955ae33bb2578c07fdfd9f1822c82057618","name":"Tingo v0.9.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T19:47:34Z","updated_at":"2027-01-01T08:03:15Z","published_at":"2027-01-01T08:03:15Z","assets":[{"id":980132643,"node_id":"RA_kwDOVg3eSc46a6Mj","name":"checksums.txt","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":526,"digest":"sha256:e9097ddb080015b7b98e249c1bca28e27b2dc3c62fd76f3a0a6253bb2b7a0729","download_count":5,"created_at":"2026-12-31T20:43:24Z","updated_at":"2026-12-31T20:43:24Z"},{"id":980132642,"node_id":"RA_kwDOVg3eSc46a6Mi","name":"latest.json","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2794,"digest":"sha256:9ebf403a8b1d6ec182038a34442af34311bc166171e87e6d20529218332ffed5","download_count":28,"created_at":"2026-12-31T20:43:24Z","updated_at":"2026-12-31T20:43:24Z"},{"id":980132560,"node_id":"RA_kwDOVg3eSc46a6LQ","name":"Tingo.app.tar.gz","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14170598,"digest":"sha256:b52c86a16f3744e5899650e1c6f129c3a1fd9171914f67aaba4aae136a6ffd01","download_count":8,"created_at":"2026-12-31T20:43:23Z","updated_at":"2026-12-31T20:43:30Z"},{"id":980132562,"node_id":"RA_kwDOVg3eSc46a6LS","name":"Tingo.app.tar.gz.sig","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":420,"digest":"sha256:f64a85e5e2df46d535bb2248d5d22cc08e1bee9bf084b6cb26a9a45c27c3b66f","download_count":4,"created_at":"2026-12-31T20:43:23Z","updated_at":"2026-12-31T20:43:23Z"},{"id":980132558,"node_id":"RA_kwDOVg3eSc46a6LO","name":"Tingo_0.9.0_aarch64.dmg","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":14658177,"digest":"sha256:8d0d591d9e25a02423dc5ac2b7085d58016ec2951c9877b40444efa75ce98909","download_count":15,"created_at":"2026-12-31T20:43:23Z","updated_at":"2026-12-31T20:43:48Z"},{"id":980132556,"node_id":"RA_kwDOVg3eSc46a6LM","name":"Tingo_0.9.0_x64-setup.exe","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":12909645,"digest":"sha256:b37603545ad24fcd3b80063a0fada9f2bcfc1231dc65f00ed596995cfc5b2a14","download_count":7,"created_at":"2026-12-31T20:43:23Z","updated_at":"2026-12-31T20:43:28Z"},{"id":980132559,"node_id":"RA_kwDOVg3eSc46a6LP","name":"Tingo_0.9.0_x64-setup.exe.sig","label":"","uploader":{"login":"tancheng33","id":19170363,"node_id":"MDQ6VXNlcjE5MTcwMzYz","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":432,"digest":"sha256:fd3f86339aad05a025dacfa567cf352b8dc08a0718af79c23c5ef0cfcec2129c","download_count":4,"created_at":"2026-12-31T20:43:23Z","updated_at":"2026-12-31T20:43:23Z"}],"body":"## 听过桌面版 v0.9.0\n\n- 开会时点「记一笔」，随手记下待办、决定和问题。会后点时间就能听回当时的话。个人笔记默认不参与自动纪要。\n- 改进本地中英文转写，尽量保留轻声短句，减少两个人的话挤在同一行。默认仍使用 X-ASR 标准版。想节省空间可以在「设置 → 识别模型」选择 INT8 轻量版。\n- 录音时切换识别模型，本场继续用原模型收尾。接着录旧会议时，新会议草稿里的标题和临时热词留在首页。\n- 修复下载重试后仍显示上次错误的问题。只有转写时会直接打开原文。Mac 缺少系统声音权限时，会提示应该为哪个应用开启权限。\n\n## Tingo for desktop v0.9.0\n\n- Capture tasks, decisions and questions with Quick note. Select a timestamp after the meeting to hear what was said. Automatic minutes leave personal notes out by default.\n- Local Chinese and English transcription keeps more quiet phrases and separates speaker turns more carefully. Standard X-ASR remains the default. Choose X-ASR INT8 in Settings to use the smaller model.\n- Switching models during a recording now leaves the current meeting on its original model until it finishes. Continuing an earlier meeting preserves the title and temporary terms of your next meeting.\n- Retrying a model download shows the latest attempt. Meetings with a transcript and no minutes open on the transcript. On Mac, the system audio permission message names the app that needs access.\n"}
